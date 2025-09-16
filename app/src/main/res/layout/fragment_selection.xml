@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Título -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="☑️ Elementos de Selección"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="16dp"
+            android:textColor="@android:color/holo_purple" />
+
+        <!-- Explicación -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            app:cardCornerRadius="8dp"
+            app:cardElevation="4dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="16dp"
+                android:text="💡 Los elementos de selección permiten al usuario elegir opciones. CheckBox para múltiples, RadioButton para una sola opción, y Switch para activar/desactivar."
+                android:textSize="16sp"
+                android:lineSpacingExtra="4dp" />
+
+        </androidx.cardview.widget.CardView>
+
+        <!-- CheckBoxes -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📋 CheckBox - Selección múltiple:"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="24dp">
+
+            <CheckBox
+                android:id="@+id/cb_option1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🍕 Pizza"
+                android:textSize="16sp"
+                android:padding="8dp" />
+
+            <CheckBox
+                android:id="@+id/cb_option2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🍔 Hamburguesa"
+                android:textSize="16sp"
+                android:padding="8dp" />
+
+            <CheckBox
+                android:id="@+id/cb_option3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🌮 Tacos"
+                android:textSize="16sp"
+                android:padding="8dp" />
+
+            <CheckBox
+                android:id="@+id/cb_option4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🍜 Ramen"
+                android:textSize="16sp"
+                android:padding="8dp" />
+
+        </LinearLayout>
+
+        <!-- RadioButtons -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🔘 RadioButton - Selección única:"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <RadioGroup
+            android:id="@+id/radio_group"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp">
+
+            <RadioButton
+                android:id="@+id/rb_android"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🤖 Android"
+                android:textSize="16sp"
+                android:padding="8dp" />
+
+            <RadioButton
+                android:id="@+id/rb_ios"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🍎 iOS"
+                android:textSize="16sp"
+                android:padding="8dp" />
+
+            <RadioButton
+                android:id="@+id/rb_web"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🌐 Web"
+                android:textSize="16sp"
+                android:padding="8dp" />
+
+            <RadioButton
+                android:id="@+id/rb_desktop"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🖥️ Desktop"
+                android:textSize="16sp"
+                android:padding="8dp" />
+
+        </RadioGroup>
+
+        <!-- Switches -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🔄 Switch - Activar/Desactivar:"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="24dp">
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/switch_notifications"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🔔 Notificaciones"
+                android:textSize="16sp"
+                android:padding="12dp" />
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/switch_location"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📍 Ubicación"
+                android:textSize="16sp"
+                android:padding="12dp" />
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/switch_dark_mode"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🌙 Modo oscuro"
+                android:textSize="16sp"
+                android:padding="12dp" />
+
+        </LinearLayout>
+
+        <!-- Botón para mostrar selecciones -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_show_selections"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:text="Mostrar Selecciones" />
+
+        <!-- Área de resultado -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="8dp"
+            app:cardElevation="4dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:id="@+id/tv_selections"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="16dp"
+                android:text="Las selecciones aparecerán aquí..."
+                android:textSize="14sp"
+                android:background="@android:color/black"
+                android:textColor="@android:color/white"
+                android:fontFamily="monospace" />
+
+        </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+
+</ScrollView>

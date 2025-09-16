@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/textFieldsFragment"
+        android:enabled="true"
+        android:icon="@android:drawable/ic_menu_edit"
+        android:title="TextFields" />
+    
+    <item
+        android:id="@+id/buttonsFragment"
+        android:enabled="true"
+        android:icon="@android:drawable/ic_menu_add"
+        android:title="Botones" />
+    
+    <item
+        android:id="@+id/selectionFragment"
+        android:enabled="true"
+        android:icon="@android:drawable/ic_menu_preferences"
+        android:title="Selección" />
+    
+    <item
+        android:id="@+id/listsFragment"
+        android:enabled="true"
+        android:icon="@android:drawable/ic_menu_sort_by_size"
+        android:title="Listas" />
+    
+    <item
+        android:id="@+id/infoFragment"
+        android:enabled="true"
+        android:icon="@android:drawable/ic_menu_info_details"
+        android:title="Info" />
+</menu>
