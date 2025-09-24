@@ -1,5 +1,6 @@
 package com.example.hw2
 
+import android.content.Intent
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
 import androidx.navigation.fragment.NavHostFragment
@@ -21,5 +22,8 @@ class MainActivity : AppCompatActivity() {
 
         // Setup bottom navigation with nav controller
         binding.bottomNavigation.setupWithNavController(navController)
+        binding.activityButton.setOnClickListener {
+            startActivity(Intent(this, MainActivity2::class.java))
+        }
     }
 }
